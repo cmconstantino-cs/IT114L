@@ -4,7 +4,7 @@
 
 ---
 
-## 👤 Student Information
+## Student Information
 
 | **Name** | Constantino, Clarence M. |
 | **Student ID** | 2025164512 |
