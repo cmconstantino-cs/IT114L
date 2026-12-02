@@ -1,7 +1,5 @@
 # [IT114L]
 
-[Write a brief 1–3 sentence description of what this project or activity is about.]
-
 ---
 
 ## Student Information
