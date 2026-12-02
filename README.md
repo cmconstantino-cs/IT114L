@@ -6,7 +6,7 @@
 
 ## Student Information
 
-| **Name** | Constantino, Clarence M. |
-| **Student ID** | 2025164512 |
-| **Year** | 2 |
+| **Name** | Constantino, Clarence M. |<br>
+| **Student ID** | 2025164512 |<br>
+| **Year** | 2 |<br>
 | **Section** | CIS201 |
